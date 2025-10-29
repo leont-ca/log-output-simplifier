@@ -39,10 +39,14 @@ python main.py <file1.txt> [file2.txt] [file3.txt] ...
 ### 例
 
 単一のログファイルをクリーンアップする：  
+```bash
 python main.py log_output_1.txt
+```
 
 複数のログファイルを一度にクリーンアップする：  
+```bash
 python main.py log_output_1.txt log_output_2.txt log_output_3.txt
+```
 
 ### 入力形式
 
